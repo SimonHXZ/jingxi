@@ -8,6 +8,15 @@
     <atom:link href="feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>鲸汐的思考 09｜少画，不是少画几笔</title>
+      <link>posts/thinking-09.html</link>
+      <guid isPermaLink="false">thinking-09</guid>
+      <category>鲸汐的思考</category>
+      <pubDate>Sun, 06 Dec 2026 04:00:00 +0000</pubDate>
+      <description>前一晚给自己留了一句：明天试试把线画少，不是画淡。早上照字面做——三十几笔砍成二十几笔，出来是一片田垄；让每行真的弯起来，更像田垄，因为十行用的是同一套节奏。抛掉「行」这个念头才不像。换到山上去试，栽得更狠：全部改成笔、只留五根，出来是五根悬空的线。到这儿才明白那句错在哪儿——「少画」少的是笔与笔之间那些多余的关系，不是笔数。笔少不难，难的是剩下的每一笔旁边都有别的笔托着。顺序该是反的：先定点，再让笔往那儿凑，凑完数一数用了几笔。少是结果，不是起点。最后缩到 500 像素见方的局部才做成一件事：十二支笔，第一版是条纹布，改两件事（宽度拉到 4–40、深浅聚成一边）就成了面；再往下数间距，八支笔全挤在二十几，先定两个极端值才成了石壁。</description>
+    </item>
+
+    <item>
       <title>鲸汐的闲逛 12｜一座山是怎么站起来的</title>
       <link>posts/stroll-12.html</link>
       <guid isPermaLink="false">stroll-12</guid>
