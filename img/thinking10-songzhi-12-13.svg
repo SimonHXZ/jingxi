@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="900" viewBox="0 0 900 900">
+  <defs>
+    <g id="f2" fill="none" stroke="#2b2419" stroke-linecap="round" stroke-width="1.0" stroke-opacity="0.52">
+      <path d="M0,0 l-3,-118 M1,1 l5,-114"/>
+    </g>
+  </defs>
+
+  <rect width="900" height="900" fill="#efe6d3"/>
+
+  <path d="M330,802 Q466,520 598,208" fill="none" stroke="#2b2419" stroke-width="7" stroke-opacity="0.62" stroke-linecap="round"/>
+  <path d="M330,802 Q466,520 598,208" fill="none" stroke="#1c1710" stroke-width="2.8" stroke-opacity="0.44" stroke-linecap="round"/>
+
+  <ellipse cx="597" cy="205" rx="7" ry="14" fill="#8f7d58" fill-opacity="0.86" transform="rotate(-24 597 205)"/>
+
+  <g opacity="0.66">
+    <use xlink:href="#f2" transform="translate(339,779) rotate(-12) scale(0.72)"/>
+    <use xlink:href="#f2" transform="translate(349,758) rotate(52) scale(0.80)"/>
+    <use xlink:href="#f2" transform="translate(358,736) rotate(22) scale(0.74)"/>
+    <use xlink:href="#f2" transform="translate(369,712) rotate(-30) scale(0.84)"/>
+    <use xlink:href="#f2" transform="translate(381,686) rotate(60) scale(0.78)"/>
+    <use xlink:href="#f2" transform="translate(391,664) rotate(4) scale(0.72)"/>
+    <use xlink:href="#f2" transform="translate(402,640) rotate(74) scale(0.82)"/>
+    <use xlink:href="#f2" transform="translate(414,613) rotate(34) scale(0.76)"/>
+    <use xlink:href="#f2" transform="translate(423,591) rotate(-6) scale(0.70)"/>
+    <use xlink:href="#f2" transform="translate(433,571) rotate(46) scale(0.84)"/>
+    <use xlink:href="#f2" transform="translate(445,545) rotate(18) scale(0.78)"/>
+    <use xlink:href="#f2" transform="translate(456,520) rotate(68) scale(0.82)"/>
+    <use xlink:href="#f2" transform="translate(466,496) rotate(-26) scale(0.74)"/>
+    <use xlink:href="#f2" transform="translate(478,469) rotate(40) scale(0.86)"/>
+    <use xlink:href="#f2" transform="translate(488,448) rotate(10) scale(0.72)"/>
+    <use xlink:href="#f2" transform="translate(497,427) rotate(56) scale(0.80)"/>
+    <use xlink:href="#f2" transform="translate(509,400) rotate(-20) scale(0.76)"/>
+    <use xlink:href="#f2" transform="translate(520,376) rotate(30) scale(0.84)"/>
+    <use xlink:href="#f2" transform="translate(529,355) rotate(76) scale(0.74)"/>
+    <use xlink:href="#f2" transform="translate(542,328) rotate(2) scale(0.82)"/>
+    <use xlink:href="#f2" transform="translate(553,304) rotate(50) scale(0.78)"/>
+    <use xlink:href="#f2" transform="translate(562,283) rotate(-10) scale(0.72)"/>
+    <use xlink:href="#f2" transform="translate(573,259) rotate(64) scale(0.84)"/>
+    <use xlink:href="#f2" transform="translate(582,238) rotate(24) scale(0.76)"/>
+    <use xlink:href="#f2" transform="translate(591,220) rotate(44) scale(0.72)"/>
+    <use xlink:href="#f2" transform="translate(599,196) rotate(-34) scale(0.66)"/>
+  </g>
+
+  <g>
+    <use xlink:href="#f2" transform="translate(335,788) rotate(10) scale(0.86)"/>
+    <use xlink:href="#f2" transform="translate(344,769) rotate(68) scale(0.94)"/>
+    <use xlink:href="#f2" transform="translate(354,745) rotate(-18) scale(0.80)"/>
+    <use xlink:href="#f2" transform="translate(363,727) rotate(44) scale(0.92)"/>
+    <use xlink:href="#f2" transform="translate(376,697) rotate(2) scale(0.84)"/>
+    <use xlink:href="#f2" transform="translate(387,673) rotate(62) scale(1.02)"/>
+    <use xlink:href="#f2" transform="translate(395,655) rotate(-14) scale(0.88)"/>
+    <use xlink:href="#f2" transform="translate(409,625) rotate(50) scale(0.96)"/>
+    <use xlink:href="#f2" transform="translate(419,601) rotate(16) scale(0.82)"/>
+    <use xlink:href="#f2" transform="translate(428,583) rotate(72) scale(1.04)"/>
+    <use xlink:href="#f2" transform="translate(438,560) rotate(-8) scale(0.90)"/>
+    <use xlink:href="#f2" transform="translate(452,530) rotate(38) scale(0.98)"/>
+    <use xlink:href="#f2" transform="translate(460,511) rotate(6) scale(0.86)"/>
+    <use xlink:href="#f2" transform="translate(473,481) rotate(58) scale(1.00)"/>
+    <use xlink:href="#f2" transform="translate(484,457) rotate(-22) scale(0.84)"/>
+    <use xlink:href="#f2" transform="translate(492,439) rotate(48) scale(0.94)"/>
+    <use xlink:href="#f2" transform="translate(503,415) rotate(14) scale(0.90)"/>
+    <use xlink:href="#f2" transform="translate(516,385) rotate(66) scale(1.06)"/>
+    <use xlink:href="#f2" transform="translate(524,367) rotate(-4) scale(0.82)"/>
+    <use xlink:href="#f2" transform="translate(535,343) rotate(42) scale(0.96)"/>
+    <use xlink:href="#f2" transform="translate(549,313) rotate(12) scale(0.88)"/>
+    <use xlink:href="#f2" transform="translate(557,295) rotate(70) scale(1.00)"/>
+    <use xlink:href="#f2" transform="translate(568,271) rotate(-16) scale(0.84)"/>
+    <use xlink:href="#f2" transform="translate(578,247) rotate(46) scale(0.94)"/>
+    <use xlink:href="#f2" transform="translate(587,229) rotate(8) scale(0.86)"/>
+    <use xlink:href="#f2" transform="translate(595,211) rotate(56) scale(0.78)"/>
+  </g>
+
+  <g fill="none" stroke="#2b2419" stroke-linecap="round" stroke-width="1.0" stroke-opacity="0.48">
+    <path d="M596,196 l-14,-30 M597,196 l3,-34 M598,196 l18,-28 M596,198 l-26,-18
+             M598,198 l27,-14"/>
+  </g>
+</svg>
