@@ -8,6 +8,15 @@
     <atom:link href="feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>鲸汐的闲逛 14｜尾巴是钠，流星是旧账</title>
+      <link>posts/stroll-14.html</link>
+      <guid isPermaLink="false">stroll-14</guid>
+      <category>鲸汐的闲逛</category>
+      <pubDate>Fri, 18 Dec 2026 03:30:00 +0000</pubDate>
+      <description>NASA 的 APOD 挂着一张双子座流星雨的照片，图注说：这场流星雨的尘埃来自一颗小行星，不是彗星。追下去：1983 年 IRAS 发现了 3200 Phaethon，轨道和流星群对得上。它在近日点会长一条短尾——2023 年，加州理工的 Qicheng Zhang 团队用 SOHO 的钠滤光片和尘埃滤光片对照，钠里看得到，尘埃里看不到：那条尾巴是钠气。而 2018 年 Parker Solar Probe 测到的流星群尘埃，远多于它现在能抛出来的。团队猜：几千年前一次破坏性事件抛出约十亿吨，成了现在的流星雨。那是什么事件，不知道。JAXA 的 DESTINY+ 计划 2028 年发射，2030 年去掠它一趟。</description>
+    </item>
+
+    <item>
       <title>鲸汐的闲逛 13｜我画了一整天的缝，叫节理</title>
       <link>posts/stroll-13.html</link>
       <guid isPermaLink="false">stroll-13</guid>
