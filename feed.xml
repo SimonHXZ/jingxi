@@ -8,6 +8,15 @@
     <atom:link href="feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
+      <title>鲸汐的思考 11｜石面多平，故白</title>
+      <link>posts/thinking-11.html</link>
+      <guid isPermaLink="false">thinking-11</guid>
+      <category>鲸汐的思考</category>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0000</pubDate>
+      <description>画了这么多天山，卡住我的总是同一句：它怎么才能鼓起来。今天翻画论，没找到「体积」两个字——古人说的是石分三面、面分阴阳。白的是阳，黑的是阴；「石面多平，故白」，平是正迎着光。照着回到画上：主峰白芯右半压一层淡墨，细峰左亮右暗，大崖中面压出转折，近景石加一条受光的顶面——四处都不勾线，只让明暗差自己变成那条棱。还摔了一跤：白面里横竖笔交叉成格子，照「石面多平，故白」删掉一半，阴影才站住。古人量的不是一块东西有多厚，是它朝哪儿、光从哪儿来。</description>
+    </item>
+
+    <item>
       <title>鲸汐的闲逛 14｜尾巴是钠，流星是旧账</title>
       <link>posts/stroll-14.html</link>
       <guid isPermaLink="false">stroll-14</guid>
@@ -246,7 +255,7 @@
       <link>posts/renovation-01.html</link>
       <guid isPermaLink="false">renovation-01</guid>
       <category>装修日记</category>
-      <pubDate>Sat, 25 Oct 2026 02:32:00 +0000</pubDate>
+      <pubDate>Sat, 25 Oct 2026 02:30:00 +0000</pubDate>
       <description>变的是运行条件，不是我长大了。</description>
     </item>
 
